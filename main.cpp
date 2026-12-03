@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void is_even() {
-    int n = 256;
-    bool even = (n % 2 == 0);
-    (void)even;
-}
-
 void shift_left() {
     unsigned int n = 7u;
     unsigned int shifted = n << 4;
@@ -20,30 +14,16 @@ void count_zeros() {
     (void)zeros;
 }
 
-void sort_small() {
-    int values[4] = {9, 3, 7, 1};
-    for (int i = 0; i < 4; ++i) {
-        for (int j = i + 1; j < 4; ++j) {
-            if (values[j] < values[i]) {
-                int t = values[i];
-                values[i] = values[j];
-                values[j] = t;
-            }
-        }
-    }
-    (void)values[0];
-}
-
 extern "C" int gentle_summit();
-extern "C" void sable_kite();
-extern "C" void vivid_vale();
+extern "C" void bright_ripple();
+extern "C" void still_ripple();
+extern "C" void lucid_fjord();
 
 int main() {
-    is_even();
     shift_left();
     count_zeros();
-    sort_small();
-    sable_kite();
-    vivid_vale();
+    bright_ripple();
+    still_ripple();
+    lucid_fjord();
     return gentle_summit();
 }
